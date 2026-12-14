@@ -16,7 +16,7 @@ There are no settings.
 
 ## Requirements
 
-- WordPress 7.1 or higher
+- WordPress 7.2 or higher
 - PHP 8.4 or higher
 
 ## Installation
@@ -45,7 +45,7 @@ composer install
 composer quality   # PHPCS and PHPStan
 
 npm ci
-npm run env:start  # WordPress 7.1 in wp-env
+npm run env:start  # WordPress 7.2 in wp-env
 npm run test:php   # Integration tests
 ```
 
